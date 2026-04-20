@@ -1,5 +1,4 @@
 import { useState } from "react";
-
 const ListaTareas = () => { //componente
   const [tarea, setTarea] = useState(""); // Para el texto del input
   const [tareas, setTareas] = useState([]); // El arreglo con todas las tareas
